@@ -35,5 +35,6 @@
     ErrorDocument 403 "Please disable proxies to view content."
     RewriteEngine On
     RewriteRule ^faq/(\w+)/(\d+)/?$ faq.php?code=$1&num=$2 [NC]
+    RewriteRule ^logs/(\d{4})/(\d{2})/(\d{2})/?$ logs.php?logdate=$1-$2-$3 [NC,QSD]
 </Directory>
 ```
